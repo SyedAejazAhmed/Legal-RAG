@@ -44,7 +44,7 @@ A powerful AI-powered legal assistant built with FastAPI and modern web technolo
 ## 📁 Project Structure
 
 ```
-LegalFlask/
+Legal-RAG/
 ├── 📄 app.py                 # Main FastAPI application
 ├── 📄 legal_assistant.py     # CLI legal assistant
 ├── 📄 Qdrant_embeding.py     # Vector database setup
@@ -134,8 +134,8 @@ python EDA/pdf_extraction.py
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/SyedAejazAhmed/LegalFlask.git
-cd LegalFlask
+git clone https://github.com/SyedAejazAhmed/Legal-RAG.git
+cd Legal-RAG
 ```
 
 ### 2️⃣ Environment Setup
@@ -379,14 +379,14 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Support
 
 - 📧 **Email**: [Contact maintainers](mailto:syedaejazahmed@example.com)
-- 🐛 **Issues**: [GitHub Issues](https://github.com/SyedAejazAhmed/LegalFlask/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/SyedAejazAhmed/LegalFlask/discussions)
+- 🐛 **Issues**: [GitHub Issues](https://github.com/SyedAejazAhmed/Legal-RAG/issues)
+- 💬 **Discussions**: [GitHub Discussions](https://github.com/SyedAejazAhmed/Legal-RAG/discussions)
 
 ## 📈 Statistics
 
-![GitHub stars](https://img.shields.io/github/stars/SyedAejazAhmed/LegalFlask)
-![GitHub forks](https://img.shields.io/github/forks/SyedAejazAhmed/LegalFlask)
-![GitHub issues](https://img.shields.io/github/issues/SyedAejazAhmed/LegalFlask)
+![GitHub stars](https://img.shields.io/github/stars/SyedAejazAhmed/Legal-RAG)
+![GitHub forks](https://img.shields.io/github/forks/SyedAejazAhmed/Legal-RAG)
+![GitHub issues](https://img.shields.io/github/issues/SyedAejazAhmed/Legal-RAG)
 
 ## Collaborators
 
@@ -401,6 +401,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 *Empowering legal professionals with AI-driven insights and analysis*
 
-[⭐ Star this repository](https://github.com/SyedAejazAhmed/LegalFlask) • [🐛 Report Bug](https://github.com/SyedAejazAhmed/LegalFlask/issues) • [✨ Request Feature](https://github.com/SyedAejazAhmed/LegalFlask/issues)
+[⭐ Star this repository](https://github.com/SyedAejazAhmed/Legal-RAG) • [🐛 Report Bug](https://github.com/SyedAejazAhmed/Legal-RAG/issues) • [✨ Request Feature](https://github.com/SyedAejazAhmed/Legal-RAG/issues)
 
 </div>
