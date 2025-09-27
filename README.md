@@ -183,7 +183,7 @@ python Qdrant_embeding.py
 
 **Easy Launch:**
 ```bash
-start_app.bat
+setup.bat
 ```
 
 **Manual Launch:**
@@ -390,8 +390,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Collaborators
 
-- [SyedAejazAhmed](https://github.com/SyedAejazAhmed) (Owner)
+- [Syed Aejaz Ahmed](https://github.com/SyedAejazAhmed) (Owner)
 - [Nowrin Begum R](https://github.com/NowrinbegumR) (Collaborator)
+- [Reya Josephine](https://github.com/Reyajosephine) (Collaborator)
+- [Subiksha P](https://github.com/Subikshaponraj) (Collaborator)
 
 ---
 
